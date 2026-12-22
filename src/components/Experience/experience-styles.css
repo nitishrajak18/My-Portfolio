@@ -1,0 +1,888 @@
+/* ======================================= */
+/* EXPERIENCE PAGE - STANDALONE STYLES    */
+/* experience-styles.css                  */
+/* ======================================= */
+
+/* Global font size increase for body text on Experience page */
+.experience-section {
+  position: relative !important;
+  z-index: 1 !important;
+  padding-top: 60px !important;
+  padding-bottom: 30px !important;
+  background-image: var(--section-background-color) !important;
+  color: white !important;
+  min-height: 100vh !important;
+  overflow: visible !important;
+  font-size: 1.125rem !important;
+}
+
+/* Force inheritance for child elements */
+.experience-section * {
+  font-size: inherit !important;
+}
+
+/* Restore large size for the main page heading ("My Experience") */
+.experience-section h1,
+.text-4xl,
+.heading {
+  font-size: 2.3rem !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  margin-bottom: 1rem !important;
+}
+
+/* Optional: also protect other headings if they became too small */
+.experience-section h2,
+.experience-section h3,
+.experience-section h4,
+.experience-section h5 {
+  font-size: revert !important;
+}
+
+/* Experience Bar (Horizontal Card) */
+
+/* ======================================= */
+/* EXPERIENCE CARD - FIXED ALIGNMENT       */
+/* ======================================= */
+
+.experience-bar {
+  width: 100% !important;
+  min-height: 180px !important;
+  height: auto !important;
+  padding: 25px 30px !important;
+
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+
+  gap: 25px !important;
+
+  background: rgba(31, 31, 31, 0.4) !important;
+  border: 1px solid rgba(199, 112, 240, 0.3) !important;
+  border-radius: 12px !important;
+
+  transition: all 0.3s ease !important;
+  cursor: pointer !important;
+  margin-bottom: 1.5rem !important;
+
+  overflow: visible !important;
+  position: relative !important;
+}
+
+.experience-bar:hover {
+  box-shadow: 0 4px 20px rgba(199, 112, 240, 0.2) !important;
+  transform: translateY(-2px) !important;
+}
+
+/* LEFT SIDE: Logo + Company Details */
+
+.experience-bar-left {
+  display: flex !important;
+  flex: 1 1 0 !important;
+  align-items: flex-start !important;
+  gap: 18px !important;
+
+  min-width: 0 !important;
+  max-width: none !important;
+  padding-right: 0 !important;
+  text-align: left !important;
+}
+
+/* Logo wrapper must NOT expand */
+.experience-logo-wrapper {
+  flex: 0 0 50px !important;
+  width: 50px !important;
+  height: 50px !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  border-radius: 50% !important;
+  overflow: hidden !important;
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Company logo */
+.experience-bar-logo {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  border-radius: 50% !important;
+  padding: 3px !important;
+  margin: 0 !important;
+}
+
+/* Only content expands */
+.experience-content {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+}
+
+.experience-company {
+  margin: 0 0 5px 0 !important;
+  font-size: 1.25rem !important;
+  line-height: 1.3 !important;
+}
+
+.experience-role {
+  margin: 0 0 5px 0 !important;
+  font-size: 1.1rem !important;
+  line-height: 1.3 !important;
+}
+
+.experience-duration {
+  margin: 0 0 12px 0 !important;
+  font-size: 0.95rem !important;
+  color: #9a9a9a !important;
+  font-style: italic !important;
+  line-height: 1.3 !important;
+}
+
+.experience-points {
+  margin: 0 !important;
+  padding-left: 20px !important;
+  line-height: 1.5 !important;
+}
+
+.experience-points li {
+  margin: 5px 0 !important;
+  padding: 0 !important;
+  font-size: 1rem !important;
+  color: #b0b0b0 !important;
+  font-weight: 600 !important;
+  line-height: 1.5 !important;
+}
+
+.experience-view-more {
+  display: inline-block !important;
+  margin-top: 10px !important;
+  color: #c770f0 !important;
+  font-size: 0.9rem !important;
+}
+
+/* RIGHT SIDE: Certificate Images */
+
+.experience-bar-right {
+  display: flex !important;
+  flex: 0 0 auto !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+
+  gap: 12px !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.experience-bar-thumb {
+  width: 140px !important;
+  height: 150px !important;
+
+  max-width: 140px !important;
+  max-height: 150px !important;
+
+  object-fit: contain !important;
+  object-position: center !important;
+
+  padding: 6px !important;
+  border-radius: 8px !important;
+  border: 2px solid rgba(199, 112, 240, 0.4) !important;
+
+  background: rgba(31, 31, 31, 0.5) !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3) !important;
+
+  transition: all 0.3s ease !important;
+  display: block !important;
+}
+
+.experience-bar-thumb:hover {
+  box-shadow: 0 4px 12px rgba(199, 112, 240, 0.5) !important;
+  transform: scale(1.05) !important;
+  border-color: rgba(199, 112, 240, 0.7) !important;
+}
+
+/* TABLET */
+@media (max-width: 992px) {
+  .experience-bar {
+    gap: 15px !important;
+    padding: 20px !important;
+  }
+
+  .experience-bar-thumb {
+    width: 110px !important;
+    height: 130px !important;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .experience-bar {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    padding: 18px !important;
+    gap: 18px !important;
+  }
+
+  .experience-bar-left {
+    width: 100% !important;
+    flex: 1 1 auto !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .experience-bar-right {
+    width: 100% !important;
+    justify-content: flex-start !important;
+    flex-wrap: wrap !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .experience-bar-thumb {
+    width: 100px !important;
+    height: 120px !important;
+  }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+  .experience-bar {
+    padding: 15px !important;
+  }
+
+  .experience-bar-left {
+    gap: 12px !important;
+  }
+
+  .experience-logo-wrapper {
+    flex-basis: 42px !important;
+    width: 42px !important;
+    height: 42px !important;
+  }
+
+  .experience-company {
+    font-size: 1.05rem !important;
+  }
+
+  .experience-role {
+    font-size: 0.95rem !important;
+  }
+
+  .experience-points li {
+    font-size: 0.88rem !important;
+  }
+
+  .experience-bar-thumb {
+    width: 85px !important;
+    height: 105px !important;
+  }
+}
+
+
+/* --------- */
+/* Experience Modal */
+/* --------- */
+
+.modal.experience-modal .modal-content {
+  background: linear-gradient(
+    to bottom left,
+    rgba(17, 16, 16, 0.95),
+    rgba(12, 8, 24, 0.98)
+  ) !important;
+  border: 2px solid rgba(199, 112, 240, 0.3) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5) !important;
+}
+
+.modal.experience-modal .modal-header {
+  padding: 2rem 2rem 1rem 2rem !important;
+  background: transparent !important;
+  border-bottom: none !important;
+}
+
+.modal.experience-modal .modal-header .purple {
+  color: #c770f0 !important;
+  font-size: 2rem !important;
+  font-weight: 600 !important;
+}
+
+.modal.experience-modal .modal-header h5 {
+  color: #b0b0b0 !important;
+  font-size: 1.25rem !important;
+}
+
+.modal.experience-modal .modal-body {
+  padding: 1rem 2rem 2rem 2rem !important;
+  max-height: 70vh !important;
+  overflow-y: auto !important;
+  color: white !important;
+  font-size: 1.1rem !important;
+}
+
+/* Custom Scrollbar for Modal */
+.modal.experience-modal .modal-body::-webkit-scrollbar {
+  width: 8px;
+}
+
+.modal.experience-modal .modal-body::-webkit-scrollbar-track {
+  background: rgba(45, 25, 80, 0.3);
+  border-radius: 10px;
+}
+
+.modal.experience-modal .modal-body::-webkit-scrollbar-thumb {
+  background: rgba(199, 112, 240, 0.6);
+  border-radius: 10px;
+}
+
+.modal.experience-modal .modal-body::-webkit-scrollbar-thumb:hover {
+  background: rgba(199, 112, 240, 0.8);
+}
+
+/* Description Section */
+.modal.experience-modal .modal-description-section {
+  margin-bottom: 2rem !important;
+  padding: 1.5rem !important;
+  background: rgba(199, 112, 240, 0.08) !important;
+  border-radius: 12px !important;
+  border-left: 4px solid #c770f0 !important;
+}
+
+.modal.experience-modal .modal-description-section h4 {
+  font-size: 1.5rem !important;
+  font-weight: 600 !important;
+  color: #c770f0 !important;
+  margin-bottom: 1rem !important;
+}
+
+.modal.experience-modal .modal-description-section p {
+  font-size: 1.1rem !important;
+  line-height: 1.7 !important;
+  margin-bottom: 0 !important;
+  color: #d0d0d0 !important;
+}
+
+/* Projects Section */
+.modal.experience-modal .modal-projects-section {
+  margin-bottom: 2rem !important;
+}
+
+.modal.experience-modal .modal-projects-section h4 {
+  font-size: 1.5rem !important;
+  font-weight: 600 !important;
+  margin-bottom: 1.5rem !important;
+  color: #c770f0 !important;
+}
+
+.modal.experience-modal .projects-list {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 1.5rem !important;
+}
+
+.modal.experience-modal .project-item-modal {
+  padding: 1.2rem !important;
+  background: rgba(31, 31, 31, 0.5) !important;
+  border-radius: 10px !important;
+  border: 1px solid rgba(199, 112, 240, 0.2) !important;
+  transition: all 0.3s ease !important;
+}
+
+.modal.experience-modal .project-item-modal:hover {
+  background: rgba(31, 31, 31, 0.7) !important;
+  border-color: rgba(199, 112, 240, 0.4) !important;
+  transform: translateX(5px) !important;
+}
+
+.modal.experience-modal .project-item-modal h5 {
+  font-size: 1.25rem !important;
+  font-weight: 500 !important;
+  color: white !important;
+  margin-bottom: 0.5rem !important;
+}
+
+.modal.experience-modal .project-item-modal h5 .purple {
+  margin-right: 0.5rem !important;
+  font-size: 1.4rem !important;
+  color: #c770f0 !important;
+}
+
+.modal.experience-modal .project-item-modal p {
+  font-size: 1.1rem !important;
+  line-height: 1.6 !important;
+  color: #b5b5b5 !important;
+  margin-bottom: 0 !important;
+}
+
+/* Screenshots Gallery */
+.modal.experience-modal .modal-screenshots-section {
+  margin-bottom: 2rem !important;
+}
+
+.modal.experience-modal .modal-screenshots-section h4 {
+  font-size: 1.5rem !important;
+  font-weight: 600 !important;
+  margin-bottom: 1.5rem !important;
+  color: #c770f0 !important;
+}
+
+.modal.experience-modal .screenshot-thumbnail {
+  position: relative !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 200px !important;
+  max-height: 400px !important;
+  border-radius: 10px !important;
+  overflow: hidden !important;
+  cursor: pointer !important;
+  border: 2px solid rgba(199, 112, 240, 0.3) !important;
+  transition: all 0.3s ease !important;
+  background: rgba(31, 31, 31, 0.5) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 1rem !important;
+}
+
+.modal.experience-modal .screenshot-thumbnail img {
+  max-width: 100% !important;
+  max-height: 350px !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+  transition: all 0.3s ease !important;
+}
+
+.modal.experience-modal .screenshot-overlay {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: rgba(199, 112, 240, 0.7) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  opacity: 0 !important;
+  transition: opacity 0.3s ease !important;
+}
+
+.modal.experience-modal .screenshot-thumbnail:hover .screenshot-overlay {
+  opacity: 1 !important;
+}
+
+.modal.experience-modal .screenshot-thumbnail:hover {
+  transform: scale(1.05) !important;
+  border-color: rgba(199, 112, 240, 0.6) !important;
+  box-shadow: 0 8px 20px rgba(199, 112, 240, 0.3) !important;
+}
+
+.modal.experience-modal .screenshot-thumbnail:hover img {
+  transform: scale(1.03) !important;
+}
+
+/* Action Buttons */
+.modal.experience-modal .modal-actions {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 1rem !important;
+  justify-content: center !important;
+  margin-top: 2rem !important;
+  padding-top: 1.5rem !important;
+  border-top: 1px solid rgba(199, 112, 240, 0.2) !important;
+}
+
+.modal.experience-modal .modal-btn-primary {
+  background: linear-gradient(135deg, #623686, #8a4aa8) !important;
+  border: none !important;
+  padding: 0.7rem 1.6rem !important;
+  font-size: 1.05rem !important;
+  border-radius: 25px !important;
+  font-weight: 500 !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 4px 15px rgba(199, 112, 240, 0.3) !important;
+}
+
+.modal.experience-modal .modal-btn-primary:hover {
+  background: linear-gradient(135deg, #7a3da1, #a458c4) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 20px rgba(199, 112, 240, 0.5) !important;
+}
+
+.modal.experience-modal .modal-btn-secondary {
+  background: rgba(100, 100, 100, 0.3) !important;
+  border: 1px solid rgba(199, 112, 240, 0.3) !important;
+  padding: 0.7rem 1.6rem !important;
+  font-size: 1.05rem !important;
+  border-radius: 25px !important;
+  font-weight: 500 !important;
+  transition: all 0.3s ease !important;
+}
+
+.modal.experience-modal .modal-btn-secondary:hover {
+  background: rgba(199, 112, 240, 0.2) !important;
+  border-color: rgba(199, 112, 240, 0.5) !important;
+}
+
+/* Full-Size Image Lightbox */
+.modal.image-lightbox-modal .modal-dialog {
+  max-width: 95vw !important;
+  max-height: 95vh !important;
+  margin: 2.5vh auto !important;
+}
+
+.modal.image-lightbox-modal .modal-content {
+  background: rgba(0, 0, 0, 0.98) !important;
+  border: 2px solid rgba(199, 112, 240, 0.4) !important;
+  border-radius: 12px !important;
+  height: 95vh !important;
+  overflow: hidden !important;
+}
+
+.modal.image-lightbox-modal .lightbox-header {
+  position: absolute !important;
+  top: 1rem !important;
+  right: 1rem !important;
+  z-index: 1000 !important;
+  display: flex !important;
+  gap: 1rem !important;
+}
+
+.modal.image-lightbox-modal .lightbox-download-btn {
+  background: linear-gradient(135deg, #623686, #8a4aa8) !important;
+  border: none !important;
+  padding: 0.6rem 1.6rem !important;
+  font-size: 1rem !important;
+  border-radius: 25px !important;
+  font-weight: 500 !important;
+  box-shadow: 0 4px 15px rgba(199, 112, 240, 0.4) !important;
+  transition: all 0.3s ease !important;
+}
+
+.modal.image-lightbox-modal .lightbox-download-btn:hover {
+  background: linear-gradient(135deg, #7a3da1, #a458c4) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 20px rgba(199, 112, 240, 0.6) !important;
+}
+
+.modal.image-lightbox-modal .lightbox-close-btn-button {
+  background: rgba(100, 100, 100, 0.4) !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  padding: 0.6rem 1.6rem !important;
+  font-size: 1rem !important;
+  border-radius: 25px !important;
+  font-weight: 500 !important;
+  transition: all 0.3s ease !important;
+  color: white !important;
+}
+
+.modal.image-lightbox-modal .lightbox-close-btn-button:hover {
+  background: rgba(150, 150, 150, 0.5) !important;
+  border-color: rgba(255, 255, 255, 0.5) !important;
+  transform: translateY(-2px) !important;
+}
+
+.modal.image-lightbox-modal .lightbox-body {
+  padding: 0 !important;
+  height: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: rgba(0, 0, 0, 0.95) !important;
+}
+
+.modal.image-lightbox-modal .lightbox-image {
+  max-width: 90% !important;
+  max-height: 90vh !important;
+  object-fit: contain !important;
+  border-radius: 8px !important;
+  box-shadow: 0 10px 50px rgba(199, 112, 240, 0.3) !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .experience-bar {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    padding: 1rem !important;
+  }
+  
+  .experience-bar-left {
+    padding-right: 0 !important;
+    margin-bottom: 1rem !important;
+    max-width: 100% !important;
+  }
+  
+  .experience-bar-right {
+    flex-direction: row !important;
+    gap: 0.5rem !important;
+    width: 100% !important;
+    justify-content: flex-start !important;
+    padding-left: 0 !important;
+    min-width: auto !important;
+  }
+  
+  .experience-bar-thumb {
+    max-width: 110px !important;       /* Slightly smaller on mobile */
+    max-height: 120px !important;      /* Slightly smaller on mobile */
+    padding: 5px !important;
+  }
+
+  .modal.experience-modal .modal-header {
+    padding: 1.5rem 1.5rem 1rem 1.5rem !important;
+  }
+
+  .modal.experience-modal .modal-header .purple {
+    font-size: 1.6rem !important;
+  }
+
+  .modal.experience-modal .modal-body {
+    padding: 1rem 1.5rem 1.5rem 1.5rem !important;
+  }
+
+  .modal.experience-modal .modal-description-section,
+  .modal.experience-modal .modal-projects-section,
+  .modal.experience-modal .modal-screenshots-section {
+    margin-bottom: 1.5rem !important;
+  }
+
+  .modal.experience-modal .screenshot-thumbnail {
+    height: auto !important;
+    min-height: 150px !important;
+    max-height: 300px !important;
+    padding: 0.75rem !important;
+  }
+  
+  .modal.experience-modal .screenshot-thumbnail img {
+    max-height: 250px !important;
+  }
+
+  .modal.experience-modal .modal-actions {
+    flex-direction: column !important;
+  }
+
+  .modal.experience-modal .modal-btn-primary,
+  .modal.experience-modal .modal-btn-secondary {
+    width: 100% !important;
+    font-size: 1rem !important;
+  }
+
+  /* Mobile heading size */
+  .experience-section h1,
+  .text-4xl,
+  .heading {
+    font-size: 2.5rem !important;
+  }
+}
+
+
+
+
+
+
+/* Certificate Heading - FORCE OVERRIDE WITH HIGHEST SPECIFICITY */
+.experience-section .certificate-heading,
+.experience-section h2.certificate-heading,
+h2.certificate-heading {
+  font-size: 2.8rem !important;              /* Main "My Certificates" heading */
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+}
+
+/* Section subheadings - FORCE OVERRIDE */
+.experience-section h3,
+.experience-section .text-center.mb-4,
+h3[style*="color: #c770f0"],
+h3[style*="color:#c770f0"] {
+  font-size: 1.8rem !important;                /* Achievement/Technical headings */
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
+}
+
+/* Remove ALL font-size inheritance for headings */
+.experience-section h2,
+.experience-section h3,
+.experience-section h4,
+.experience-section h5 {
+  font-size: revert !important;
+}
+
+/* Equal height rows for certificates */
+.certificate-card {
+  height: 100% !important;
+}
+
+/* Make all cards in same row equal height */
+.g-4 > [class*="col-"] {
+  display: flex !important;
+}
+
+/* ────────────── Certificates Section ────────────── */
+.certificate-card {
+  background: rgba(31, 31, 31, 0.3) !important;
+  border: 3px solid rgba(199, 112, 240, 1) !important;
+  border-radius: 12px !important;
+  padding: 0 !important;
+  transition: all 0.3s ease !important;
+  cursor: pointer !important;
+  overflow: hidden !important;
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;                   /* Fill parent column */
+}
+
+.certificate-card:hover {
+  transform: translateY(-8px) !important;
+  box-shadow: 0 12px 30px rgba(199, 112, 240, 0.25) !important;
+  border-color: rgba(199, 112, 240, 1.2) !important;
+}
+
+.certificate-image-wrapper {
+  position: relative !important;
+  overflow: hidden !important;
+  border-radius: 10px 10px 0 0 !important;
+  background: rgba(20, 20, 20, 0.5) !important;
+  padding: 12px !important;                  /* Padding for all certificates */
+  margin: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  flex: 1 !important;                        /* Grow to fill available space */
+  min-height: 300px !important;              /* Minimum height */
+}
+
+.certificate-img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  display: block !important;
+  object-fit: contain !important;            /* Full certificate visible */
+  object-position: center !important;
+  transition: transform 0.4s ease !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.certificate-card:hover .certificate-img {
+  transform: scale(1.05) !important;
+}
+
+.certificate-name {
+  font-size: 1.15rem !important;
+  margin: 0 !important;
+  padding: 1rem !important;
+  color: #d0d0d0 !important;
+  font-weight: 500 !important;
+  background: rgba(31, 31, 31, 0.5) !important;
+  text-align: center !important;
+  border-radius: 0 0 10px 10px !important;
+  flex-shrink: 0 !important;                 /* Don't shrink text area */
+}
+
+/* ────────────── Certificate Lightbox ────────────── */
+.cert-lightbox {
+  position: fixed !important;
+  inset: 0 !important;
+  background: rgba(0, 0, 0, 0.94) !important;
+  z-index: 3000 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  backdrop-filter: blur(10px) !important;
+  padding: 20px !important;
+}
+
+.cert-lightbox-wrapper {
+  position: relative !important;
+  max-width: calc(100vw - 140px) !important;
+  max-height: calc(100vh - 80px) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.cert-lightbox-content {
+  position: relative !important;
+  width: 100% !important;
+  height: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: visible !important;
+  border-radius: 16px !important;
+  background: transparent !important;
+}
+
+.cert-full-img {
+  max-width: 100% !important;
+  max-height: calc(95vh - 105px) !important;
+  width: auto !important;
+  height: auto !important;
+  border-radius: 12px !important;
+  border: 4px solid #c770f0 !important;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.9) !important;
+  object-fit: contain !important;
+  display: block !important;
+  margin: 0 !important;
+}
+
+.cert-close-btn {
+  position: absolute !important;
+  top: 0 !important;
+  right: -70px !important;
+  background: #c770f0 !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 50% !important;
+  width: 50px !important;
+  height: 50px !important;
+  font-size: 2.2rem !important;
+  line-height: 1 !important;
+  cursor: pointer !important;
+  box-shadow: 0 8px 25px rgba(199, 112, 240, 0.6) !important;
+  transition: all 0.25s !important;
+  z-index: 10 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  font-family: Arial, sans-serif !important;
+}
+
+.cert-close-btn:hover {
+  background: #a55cd1 !important;
+  transform: scale(1.15) rotate(90deg) !important;
+  box-shadow: 0 10px 30px rgba(199, 112, 240, 0.8) !important;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .certificate-image-wrapper {
+    min-height: 220px !important;
+  }
+  
+  .cert-lightbox {
+    padding: 20px 10px !important;
+  }
+  
+  .cert-lightbox-wrapper {
+    max-width: 85vw !important;
+  }
+  
+  .cert-close-btn {
+    top: -55px !important;
+    right: 0 !important;
+    width: 45px !important;
+    height: 45px !important;
+    font-size: 2rem !important;
+  }
+  
+  .cert-full-img {
+    max-height: 90vh !important;
+  }
+}
