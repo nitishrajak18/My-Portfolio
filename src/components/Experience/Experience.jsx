@@ -30,7 +30,7 @@ function Experience() {
         <Row className="justify-content-center g-3">
           <Col xs={12} md={10}>
             <ExperienceCard
-              role="Web Developer Intern"
+              role="Full Stack Developer Intern"
               company="Megamind IT Services"
               logo={mega}
               duration="August 2025 - March 2026"
@@ -42,9 +42,9 @@ function Experience() {
               ]}
               images={[megalor, megacertificate]}
               modalImages={[megalor, megacertificate]}
-              description={`**Web Developer Intern — Megamind IT Services**
+              description={`**Full Stack Developer Intern — Megamind IT Services**
 
-I worked as a **Web Developer Intern** at Megamind IT Services from August 2025 to March 2026 in a remote role.
+I worked as a **Full stack Developer Intern** at Megamind IT Services from August 2025 to March 2026 in a remote role.
 
 During my internship, I worked on developing and maintaining responsive websites for clients across **India, the USA, and the UK**.
 

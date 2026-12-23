@@ -23,7 +23,7 @@ function AboutCard() {
             <br />
 
             I enjoy working with technologies like MERN Stack, Python,
-            FastAPI, LangChain and Machine Learning. I also love
+            FastAPI, LangChain, LangGraph and Machine Learning. I also love
             solving challenging DSA problems and continuously
             exploring new technologies.
 

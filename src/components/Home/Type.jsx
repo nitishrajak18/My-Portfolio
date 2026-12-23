@@ -8,7 +8,7 @@ function Type() {
         strings: [
           " Full Stack Developer",
           "ML/AI Developer",
-          "MERN Developer"
+          "GenAI Engineer"
         ],
         autoStart: true,
         loop: true,

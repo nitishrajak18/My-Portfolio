@@ -45,7 +45,7 @@ function Home2() {
 
               <i>
                 <b className="purple">
-                  {" "} GenAI, RAG, LangChain, FastAPI, FAISS and Machine Learning.
+                  {" "} GenAI, RAG, LangChain, LangGraph FastAPI, FAISS and Machine Learning.
                 </b>
               </i>
 
